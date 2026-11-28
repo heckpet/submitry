@@ -1,0 +1,13 @@
+{
+  "name": "submitry",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "observability": { "enabled": true },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "submitry",
+      "migrations_dir": "schema/migrations","database_id": "3e8c0834-9b48-4710-92c0-83915ed2a864"
+    }
+  ]
+}

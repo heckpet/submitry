@@ -1,0 +1,24 @@
+{
+  "name": "submitry",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deploy stub for Submitry. Contains no product code: the build downloads the licensed, signed release.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "ADMIN_TOKEN": {
+        "description": "Choose a long random password. It protects the admin API. **Before you click Deploy:** open **Advanced settings** at the bottom, add a **build variable** named `LICENSE_KEY` with your license key and tick **Encrypt**. Without it the build stops and nothing is deployed."
+      }
+    }
+  }
+}
